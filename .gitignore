@@ -1,0 +1,13 @@
+/.env
+/logs
+/coverage
+.DS_Store
+*.log
+/node_modules
+/dist
+/coverage
+.env.local
+.env.development
+.env.test
+.env.production
+    
